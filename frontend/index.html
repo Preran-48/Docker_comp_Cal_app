@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header class="card-header">
+        <h1 class="title">Calculator</h1>
+        <p class="subtitle">Simple calculator (frontend calls backend)</p>
+      </header>
+
+      <section class="controls">
+        <div class="row">
+          <input id="a" type="number" placeholder="First number" />
+          <input id="b" type="number" placeholder="Second number" />
+        </div>
+
+        <div class="row small">
+          <select id="op" aria-label="operation">
+            <option value="add">+</option>
+            <option value="sub">−</option>
+            <option value="mul">×</option>
+            <option value="div">÷</option>
+          </select>
+
+          <button id="calc" class="btn primary">Calculate</button>
+          <button id="clear" class="btn ghost">Clear</button>
+        </div>
+
+        <p id="result" class="result">Result: —</p>
+      </section>
+
+      <section id="history" class="history">
+        <h2 class="h2">Last calculations</h2>
+        <div id="hist-placeholder" class="hist-placeholder">Loading…</div>
+      </section>
+
+      <footer class="card-footer">
+        <small>Demo app · Backend powered</small>
+      </footer>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
